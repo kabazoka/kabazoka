@@ -6,7 +6,7 @@
 |_|\_\ \__,_|_.__/ \__,_/___\___/|_|\_\__,_|
 ```
 
-**Hao Chen** · BSP Engineer @ [AAEON Technology](https://www.aaeon.com/) · Taipei 🇹🇼
+**Hao Chen** · Embedded Software Engineer @ [AAEON Technology](https://www.aaeon.com/) · Taipei
 
 Building Board Support Packages for ARM-based industrial computers.  
 Linux kernel drivers · Device trees · Yocto builds · Hardware validation · NXP i.MX · MediaTek Genio
