@@ -1,12 +1,4 @@
-```
- _           _                     _         
-| | __  __ _| |__   __ _ _______  | | ____ _ 
-| |/ / / _` | '_ \ / _` |_  / _ \| |/ / _` |
-|   < | (_| | |_) | (_| |/ / (_) |   < (_| |
-|_|\_\ \__,_|_.__/ \__,_/___\___/|_|\_\__,_|
-```
-
-**Hao Chen** · Embedded Software Engineer @ [AAEON Technology](https://www.aaeon.com/) · Taipei
+**Hao Chen** · Embedded Software Engineer @ Taipei
 
 Building Board Support Packages for ARM-based industrial computers.  
 Linux kernel drivers · Device trees · Yocto builds · Hardware validation · NXP i.MX · MediaTek Genio
